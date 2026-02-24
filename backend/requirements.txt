@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+python-multipart
+numpy
+scipy
+scikit-learn
+xgboost
+matplotlib
+seaborn
+Pillow
+pandas
+httpx
+pydantic
