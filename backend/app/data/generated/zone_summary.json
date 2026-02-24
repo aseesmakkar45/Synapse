@@ -1,0 +1,98 @@
+[
+  {
+    "zone_id": 0,
+    "angle_start": 0,
+    "angle_end": 45,
+    "label": "Fine Leg",
+    "density": 341,
+    "events": 9,
+    "misfield_rate": 0.222,
+    "boundary_leaks": 2,
+    "risk_score": 0.33,
+    "coverage_pct": 89.8
+  },
+  {
+    "zone_id": 1,
+    "angle_start": 45,
+    "angle_end": 90,
+    "label": "Square Leg",
+    "density": 159,
+    "events": 14,
+    "misfield_rate": 0.0,
+    "boundary_leaks": 8,
+    "risk_score": 0.72,
+    "coverage_pct": 40.2
+  },
+  {
+    "zone_id": 2,
+    "angle_start": 90,
+    "angle_end": 135,
+    "label": "Mid-wicket",
+    "density": 1224,
+    "events": 15,
+    "misfield_rate": 0.067,
+    "boundary_leaks": 6,
+    "risk_score": 0.56,
+    "coverage_pct": 66.5
+  },
+  {
+    "zone_id": 3,
+    "angle_start": 135,
+    "angle_end": 180,
+    "label": "Mid-on",
+    "density": 789,
+    "events": 13,
+    "misfield_rate": 0.154,
+    "boundary_leaks": 2,
+    "risk_score": 0.54,
+    "coverage_pct": 77.2
+  },
+  {
+    "zone_id": 4,
+    "angle_start": 180,
+    "angle_end": 225,
+    "label": "Mid-off",
+    "density": 74,
+    "events": 22,
+    "misfield_rate": 0.182,
+    "boundary_leaks": 7,
+    "risk_score": 0.51,
+    "coverage_pct": 97.4
+  },
+  {
+    "zone_id": 5,
+    "angle_start": 225,
+    "angle_end": 270,
+    "label": "Cover",
+    "density": 258,
+    "events": 19,
+    "misfield_rate": 0.211,
+    "boundary_leaks": 8,
+    "risk_score": 0.86,
+    "coverage_pct": 51.5
+  },
+  {
+    "zone_id": 6,
+    "angle_start": 270,
+    "angle_end": 315,
+    "label": "Point",
+    "density": 1373,
+    "events": 10,
+    "misfield_rate": 0.1,
+    "boundary_leaks": 1,
+    "risk_score": 0.1,
+    "coverage_pct": 96.0
+  },
+  {
+    "zone_id": 7,
+    "angle_start": 315,
+    "angle_end": 360,
+    "label": "Third Man",
+    "density": 1282,
+    "events": 18,
+    "misfield_rate": 0.167,
+    "boundary_leaks": 8,
+    "risk_score": 0.44,
+    "coverage_pct": 47.1
+  }
+]

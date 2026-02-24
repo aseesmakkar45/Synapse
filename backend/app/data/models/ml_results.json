@@ -1,0 +1,187 @@
+{
+  "clustering": {
+    "model": "KMeans",
+    "n_clusters": 5,
+    "inertia": 375.63,
+    "clusters": [
+      {
+        "cluster_id": 0,
+        "center_x": 8.19,
+        "center_y": -16.39,
+        "size": 708,
+        "avg_speed": 13.58,
+        "label": "Deep Defense"
+      },
+      {
+        "cluster_id": 1,
+        "center_x": -20.36,
+        "center_y": 48.57,
+        "size": 259,
+        "avg_speed": 14.48,
+        "label": "Inner Ring"
+      },
+      {
+        "cluster_id": 2,
+        "center_x": 51.05,
+        "center_y": -27.34,
+        "size": 376,
+        "avg_speed": 14.72,
+        "label": "Slip Cordon"
+      },
+      {
+        "cluster_id": 3,
+        "center_x": -25.6,
+        "center_y": 17.79,
+        "size": 476,
+        "avg_speed": 13.91,
+        "label": "Mid-wicket Zone"
+      },
+      {
+        "cluster_id": 4,
+        "center_x": 22.69,
+        "center_y": 12.6,
+        "size": 181,
+        "avg_speed": 13.32,
+        "label": "Cover Region"
+      }
+    ],
+    "description": "Identifies positioning patterns and high-density fielding zones"
+  },
+  "catch_probability": {
+    "model": "LogisticRegression",
+    "task": "Catch Probability",
+    "accuracy": 0.7222,
+    "coefficients": {
+      "reaction_time_ms": -0.2101,
+      "distance_covered_m": -0.319,
+      "chase_speed_ms": -0.201
+    },
+    "intercept": -1.5063,
+    "features": [
+      "reaction_time_ms",
+      "distance_covered_m",
+      "chase_speed_ms"
+    ],
+    "description": "Predicts catch probability based on reaction time, distance, and speed"
+  },
+  "zone_leakage": {
+    "model": "RandomForest",
+    "task": "Zone Leakage Prediction",
+    "accuracy": 1.0,
+    "feature_importances": {
+      "shot_angle": 0.0041,
+      "shot_distance": 0.0032,
+      "over": 0.0011,
+      "runs": 0.9916
+    },
+    "n_estimators": 100,
+    "max_depth": 8,
+    "features": [
+      "shot_angle",
+      "shot_distance",
+      "over",
+      "runs"
+    ],
+    "description": "Predicts boundary leakage based on shot angle, distance, and match context"
+  },
+  "speed_estimation": {
+    "model": "LinearRegression",
+    "task": "Movement Speed Estimation",
+    "r2_score": -0.0389,
+    "rmse": 1.6108,
+    "coefficients": {
+      "distance_covered_m": 0.023,
+      "reaction_time_ms": -0.0006
+    },
+    "intercept": 6.2325,
+    "features": [
+      "distance_covered_m",
+      "reaction_time_ms"
+    ],
+    "description": "Estimates chase speed from distance covered and reaction time"
+  },
+  "throw_velocity": {
+    "model": "Ridge",
+    "task": "Throw Velocity Prediction",
+    "r2_score": 0.252,
+    "alpha": 1.0,
+    "coefficients": {
+      "distance_covered_m": -0.2976,
+      "chase_speed_ms": 0.9383,
+      "reaction_time_ms": 0.6241
+    },
+    "features": [
+      "distance_covered_m",
+      "chase_speed_ms",
+      "reaction_time_ms"
+    ],
+    "description": "Predicts throw velocity using distance, chase speed, and reaction time"
+  },
+  "field_placement": {
+    "model": "XGBoost",
+    "task": "Optimal Field Placement",
+    "accuracy": 0.8183,
+    "feature_importances": {
+      "shot_angle": 0.2661,
+      "shot_distance": 0.2733,
+      "over": 0.245,
+      "innings": 0.2157
+    },
+    "n_estimators": 100,
+    "max_depth": 6,
+    "features": [
+      "shot_angle",
+      "shot_distance",
+      "over",
+      "innings"
+    ],
+    "description": "Recommends optimal field placement based on batter and match patterns",
+    "recommendations": [
+      {
+        "recommendation_rank": 1,
+        "boundary_risk": 0.67,
+        "field_x": 45,
+        "field_y": -35,
+        "zone_id": 3,
+        "position": "Deep Mid-wicket",
+        "reason": "High boundary leak probability (67%)"
+      },
+      {
+        "recommendation_rank": 2,
+        "boundary_risk": 0.55,
+        "field_x": -50,
+        "field_y": 10,
+        "zone_id": 6,
+        "position": "Short Cover",
+        "reason": "Frequent drives through cover gap"
+      },
+      {
+        "recommendation_rank": 3,
+        "boundary_risk": 0.42,
+        "field_x": 20,
+        "field_y": -55,
+        "zone_id": 1,
+        "position": "Fine Leg",
+        "reason": "Pace bowler leaking boundaries fine"
+      },
+      {
+        "recommendation_rank": 4,
+        "boundary_risk": 0.23,
+        "field_x": -25,
+        "field_y": 50,
+        "zone_id": 8,
+        "position": "Slip",
+        "reason": "Catch probability 23% with new ball"
+      },
+      {
+        "recommendation_rank": 5,
+        "boundary_risk": 0.15,
+        "field_x": 25,
+        "field_y": 50,
+        "zone_id": 4,
+        "position": "Long-on",
+        "reason": "Spinner economy improvement by 15%"
+      }
+    ]
+  }
+}

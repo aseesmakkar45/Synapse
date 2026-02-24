@@ -1,0 +1,121 @@
+event_id,over,ball,fielder_id,fielder_name,position,event_type,x,y,reaction_time_ms,distance_covered_m,chase_speed_ms,pickup_release_s,throw_velocity_ms,success,runs_saved
+0,3,3,1,Virat Kohli,Gully,dive,-39.68,-8.09,311.6,27.9,7.3,,,True,3
+1,37,4,8,Mohammed Siraj,Fine Leg,ground_stop,-1.27,-32.92,516.6,12.4,4.84,1.97,,True,0
+2,46,3,9,Yuzvendra Chahal,Third Man,ground_stop,2.49,-5.66,509.5,10.9,4.12,0.42,,True,2
+3,2,6,6,Rishabh Pant,Mid-wicket,pickup_throw,-10.04,-5.5,613.5,26.0,5.57,1.16,21.5,True,2
+4,2,2,7,Suryakumar Yadav,Square Leg,pickup_throw,-18.36,39.33,453.0,12.5,6.77,1.15,40.6,True,0
+5,18,1,0,Rohit Sharma,Slip,catch,-45.14,-8.49,319.4,20.9,7.86,,28.9,True,3
+6,28,3,9,Yuzvendra Chahal,Third Man,chase,55.67,-6.67,638.8,10.4,8.03,,,True,3
+7,18,4,2,KL Rahul,Point,misfield,-9.37,-41.7,284.5,32.0,9.29,,,False,0
+8,50,5,9,Yuzvendra Chahal,Third Man,misfield,22.93,-17.07,227.7,32.8,6.9,,,False,0
+9,9,2,0,Rohit Sharma,Slip,dive,-10.37,-38.66,618.4,30.7,7.34,,,True,4
+10,46,3,7,Suryakumar Yadav,Square Leg,dive,-8.38,9.6,565.4,23.1,6.97,,,True,1
+11,24,6,0,Rohit Sharma,Slip,chase,-6.99,-40.72,497.6,18.4,4.49,,,True,3
+12,33,1,4,Jasprit Bumrah,Mid-off,chase,18.86,-11.59,221.3,17.5,9.16,,,True,0
+13,36,6,8,Mohammed Siraj,Fine Leg,catch,-13.23,-5.61,247.4,7.0,5.56,,29.5,True,3
+14,10,4,3,Ravindra Jadeja,Cover,chase,-18.37,15.87,517.4,13.9,4.26,,,True,2
+15,3,6,3,Ravindra Jadeja,Cover,dive,-16.29,-15.89,485.4,16.8,7.61,,,True,1
+16,14,1,9,Yuzvendra Chahal,Third Man,chase,5.71,29.4,250.9,2.1,6.91,,,True,3
+17,34,2,10,Shubman Gill,Long-on,catch,-26.88,28.32,263.5,29.2,7.74,,24.0,True,3
+18,37,2,6,Rishabh Pant,Mid-wicket,dive,41.33,-49.92,386.2,27.4,5.25,,,True,0
+19,21,4,4,Jasprit Bumrah,Mid-off,misfield,40.4,37.63,579.3,10.0,6.82,,,False,0
+20,24,1,1,Virat Kohli,Gully,misfield,-15.04,-10.15,639.7,34.2,6.93,,,False,0
+21,34,3,5,Hardik Pandya,Mid-on,dive,1.97,12.54,450.3,21.8,8.84,,,True,1
+22,44,1,0,Rohit Sharma,Slip,catch,2.93,22.34,537.7,22.8,7.58,,24.5,True,2
+23,40,2,5,Hardik Pandya,Mid-on,chase,-0.49,12.96,610.7,26.7,4.31,,,True,1
+24,40,1,1,Virat Kohli,Gully,pickup_throw,13.76,-5.76,357.7,19.3,5.39,2.06,21.8,True,0
+25,9,4,3,Ravindra Jadeja,Cover,ground_stop,8.17,57.16,374.1,6.6,6.4,1.32,,True,2
+26,41,1,0,Rohit Sharma,Slip,catch,-48.29,-21.21,418.1,14.3,4.64,,19.0,True,4
+27,23,3,7,Suryakumar Yadav,Square Leg,misfield,18.87,-7.66,250.3,2.0,6.12,,,False,0
+28,38,1,2,KL Rahul,Point,dive,20.23,62.34,503.6,10.0,6.53,,,True,2
+29,44,4,7,Suryakumar Yadav,Square Leg,catch,-45.73,-5.29,636.8,3.7,6.96,,37.7,True,2
+30,38,1,9,Yuzvendra Chahal,Third Man,dive,-3.2,-29.19,430.8,32.1,7.71,,,True,4
+31,28,3,10,Shubman Gill,Long-on,dive,-45.05,24.25,449.9,19.2,9.26,,,True,4
+32,45,6,7,Suryakumar Yadav,Square Leg,ground_stop,7.49,-36.24,242.4,30.5,4.98,1.76,,True,1
+33,27,2,7,Suryakumar Yadav,Square Leg,misfield,19.96,-13.0,205.6,28.0,5.9,,,False,0
+34,23,4,6,Rishabh Pant,Mid-wicket,dive,14.74,-1.01,303.0,6.8,7.21,,,True,2
+35,40,1,9,Yuzvendra Chahal,Third Man,ground_stop,1.29,20.12,507.2,8.5,5.93,1.91,,True,4
+36,21,3,7,Suryakumar Yadav,Square Leg,catch,54.08,-2.09,602.8,29.5,6.88,,18.0,True,2
+37,6,4,4,Jasprit Bumrah,Mid-off,ground_stop,42.16,31.78,552.7,20.1,9.08,0.67,,True,1
+38,10,6,1,Virat Kohli,Gully,chase,9.96,8.12,261.9,17.5,4.99,,,True,2
+39,37,4,2,KL Rahul,Point,ground_stop,20.47,-5.89,535.4,33.0,4.45,1.46,,True,3
+40,46,4,4,Jasprit Bumrah,Mid-off,ground_stop,-5.65,26.95,250.7,31.2,7.82,1.79,,True,3
+41,12,3,6,Rishabh Pant,Mid-wicket,catch,-42.4,20.02,297.0,28.5,6.45,,39.6,True,2
+42,11,3,0,Rohit Sharma,Slip,catch,0.76,-32.71,579.3,4.4,5.94,,34.7,True,0
+43,27,6,9,Yuzvendra Chahal,Third Man,catch,47.72,-37.12,227.3,22.8,4.69,,20.0,True,1
+44,39,1,5,Hardik Pandya,Mid-on,ground_stop,4.69,-2.66,358.6,6.6,8.86,0.97,,True,4
+45,33,2,9,Yuzvendra Chahal,Third Man,misfield,-3.64,18.77,527.5,6.4,4.47,,,False,0
+46,43,4,1,Virat Kohli,Gully,chase,-24.38,-43.45,355.4,16.6,7.28,,,True,3
+47,10,4,4,Jasprit Bumrah,Mid-off,catch,9.17,-2.03,294.4,6.0,6.12,,18.4,True,3
+48,32,1,3,Ravindra Jadeja,Cover,dive,16.71,25.03,315.9,19.7,6.67,,,True,0
+49,16,5,10,Shubman Gill,Long-on,pickup_throw,-4.36,15.12,434.6,18.7,7.07,0.86,21.0,True,1
+50,30,2,2,KL Rahul,Point,pickup_throw,36.79,-11.5,562.7,30.9,5.24,1.71,27.8,True,4
+51,28,2,10,Shubman Gill,Long-on,pickup_throw,-9.58,28.51,388.2,7.3,5.41,0.85,19.7,True,3
+52,24,5,8,Mohammed Siraj,Fine Leg,misfield,11.08,7.12,445.4,31.6,6.12,,,False,0
+53,34,4,3,Ravindra Jadeja,Cover,ground_stop,41.27,-45.86,444.2,7.3,5.13,1.03,,True,2
+54,37,2,1,Virat Kohli,Gully,chase,0.53,26.13,255.3,33.7,9.46,,,True,4
+55,45,2,1,Virat Kohli,Gully,catch,13.01,-7.65,354.0,31.3,4.5,,29.0,True,2
+56,37,5,3,Ravindra Jadeja,Cover,catch,-5.06,-2.14,564.1,32.1,6.96,,40.8,True,3
+57,22,1,5,Hardik Pandya,Mid-on,misfield,-11.14,-21.79,247.6,33.6,4.96,,,False,0
+58,46,3,9,Yuzvendra Chahal,Third Man,misfield,-31.2,-27.72,413.4,33.1,7.97,,,False,0
+59,25,5,0,Rohit Sharma,Slip,ground_stop,54.55,-30.5,238.1,21.9,7.17,0.75,,True,2
+60,16,4,10,Shubman Gill,Long-on,catch,28.72,-13.95,552.8,20.3,4.03,,21.5,True,2
+61,13,2,0,Rohit Sharma,Slip,chase,9.23,7.32,267.6,7.7,9.05,,,True,3
+62,21,5,4,Jasprit Bumrah,Mid-off,misfield,-41.21,9.49,200.5,3.8,8.33,,,False,0
+63,43,2,9,Yuzvendra Chahal,Third Man,misfield,2.91,-29.55,377.9,20.5,4.5,,,False,0
+64,50,1,9,Yuzvendra Chahal,Third Man,misfield,-12.2,-37.52,372.1,23.7,7.6,,,False,0
+65,37,5,3,Ravindra Jadeja,Cover,ground_stop,-8.31,4.87,524.2,7.5,5.26,0.54,,True,0
+66,40,3,2,KL Rahul,Point,pickup_throw,6.76,-5.24,435.0,27.6,4.67,1.26,27.5,True,1
+67,42,3,4,Jasprit Bumrah,Mid-off,catch,-6.47,6.68,454.4,25.3,4.34,,23.6,True,4
+68,3,2,0,Rohit Sharma,Slip,chase,-2.81,11.03,496.3,29.4,9.26,,,True,1
+69,43,5,3,Ravindra Jadeja,Cover,catch,-51.34,-8.03,341.1,4.3,5.48,,20.7,True,2
+70,5,1,0,Rohit Sharma,Slip,pickup_throw,-12.52,45.77,416.1,19.9,8.36,1.06,23.7,True,0
+71,17,5,10,Shubman Gill,Long-on,chase,-30.93,26.22,649.0,25.5,5.51,,,True,1
+72,20,3,2,KL Rahul,Point,dive,-58.21,-24.58,319.2,29.3,8.29,,,True,0
+73,22,2,6,Rishabh Pant,Mid-wicket,catch,-47.0,34.01,614.1,9.8,7.46,,33.5,True,0
+74,17,4,1,Virat Kohli,Gully,pickup_throw,-0.88,38.67,237.2,14.0,4.07,1.02,19.1,True,3
+75,23,6,2,KL Rahul,Point,catch,17.42,-19.91,253.7,31.6,6.05,,32.2,True,0
+76,13,4,8,Mohammed Siraj,Fine Leg,chase,-6.35,-38.19,633.9,25.2,5.45,,,True,1
+77,29,6,1,Virat Kohli,Gully,ground_stop,0.67,38.07,354.4,31.3,6.01,0.55,,True,1
+78,42,3,1,Virat Kohli,Gully,ground_stop,-29.97,2.77,237.7,21.7,9.21,1.18,,True,0
+79,13,3,4,Jasprit Bumrah,Mid-off,chase,-6.93,-1.61,553.2,31.7,4.52,,,True,2
+80,5,2,4,Jasprit Bumrah,Mid-off,chase,-5.4,-5.79,212.9,25.9,6.7,,,True,0
+81,14,4,10,Shubman Gill,Long-on,dive,-7.05,-23.28,557.1,11.2,7.29,,,True,4
+82,1,2,6,Rishabh Pant,Mid-wicket,ground_stop,-19.7,-38.03,470.5,15.9,6.82,1.27,,True,3
+83,41,4,7,Suryakumar Yadav,Square Leg,chase,-17.38,-8.9,413.8,24.8,8.55,,,True,2
+84,4,1,7,Suryakumar Yadav,Square Leg,ground_stop,-22.52,-14.86,449.3,33.1,8.59,1.49,,True,4
+85,39,2,10,Shubman Gill,Long-on,catch,-18.74,12.39,547.1,21.9,6.85,,36.7,True,0
+86,43,4,7,Suryakumar Yadav,Square Leg,chase,12.01,-24.05,560.4,10.4,6.39,,,True,2
+87,43,6,4,Jasprit Bumrah,Mid-off,pickup_throw,22.56,-61.84,332.9,10.4,4.88,1.6,18.4,True,0
+88,2,6,4,Jasprit Bumrah,Mid-off,dive,-5.19,51.31,401.1,5.3,6.32,,,True,4
+89,31,6,9,Yuzvendra Chahal,Third Man,pickup_throw,-17.69,-38.22,501.9,33.6,4.43,1.66,19.7,True,0
+90,3,5,0,Rohit Sharma,Slip,chase,-7.03,-3.17,282.7,15.8,4.65,,,True,3
+91,12,6,4,Jasprit Bumrah,Mid-off,misfield,-16.96,5.37,486.9,34.7,9.39,,,False,0
+92,31,3,4,Jasprit Bumrah,Mid-off,chase,-3.4,-5.5,548.2,2.8,5.05,,,True,2
+93,39,1,8,Mohammed Siraj,Fine Leg,catch,5.34,8.22,356.4,4.3,5.42,,19.9,True,3
+94,10,1,2,KL Rahul,Point,catch,26.25,25.05,598.3,2.1,6.98,,37.8,True,3
+95,32,2,6,Rishabh Pant,Mid-wicket,misfield,-8.24,-0.13,328.7,14.1,9.46,,,False,0
+96,30,4,3,Ravindra Jadeja,Cover,chase,-20.92,-29.4,565.8,4.4,8.27,,,True,0
+97,5,5,7,Suryakumar Yadav,Square Leg,catch,5.33,13.65,483.3,16.7,6.67,,23.5,True,3
+98,35,3,2,KL Rahul,Point,dive,-33.47,-1.77,197.3,7.0,4.4,,,True,1
+99,7,6,9,Yuzvendra Chahal,Third Man,ground_stop,46.32,-29.86,436.7,8.4,7.79,0.96,,True,0
+100,39,3,2,KL Rahul,Point,dive,-33.31,11.59,197.6,34.7,7.24,,,True,0
+101,13,6,5,Hardik Pandya,Mid-on,pickup_throw,-3.34,27.43,538.1,32.8,5.96,0.65,21.7,True,1
+102,29,1,7,Suryakumar Yadav,Square Leg,misfield,-15.5,-32.72,423.7,13.2,4.05,,,False,0
+103,13,5,3,Ravindra Jadeja,Cover,chase,6.45,25.19,204.8,26.1,6.81,,,True,3
+104,9,1,6,Rishabh Pant,Mid-wicket,pickup_throw,13.75,32.85,223.4,3.4,4.1,0.96,35.2,True,3
+105,34,1,0,Rohit Sharma,Slip,chase,-35.73,25.45,304.5,28.7,5.64,,,True,0
+106,23,5,3,Ravindra Jadeja,Cover,catch,-7.02,-2.17,268.2,28.7,7.13,,21.4,True,3
+107,27,4,9,Yuzvendra Chahal,Third Man,pickup_throw,2.94,44.2,481.3,19.4,5.31,1.34,41.9,True,0
+108,22,4,1,Virat Kohli,Gully,ground_stop,-6.65,-31.86,625.7,10.3,4.7,2.01,,True,0
+109,18,1,0,Rohit Sharma,Slip,ground_stop,-10.9,-6.57,444.2,12.9,6.28,1.37,,True,1
+110,13,5,8,Mohammed Siraj,Fine Leg,catch,-18.68,-19.93,378.3,23.9,8.58,,28.9,True,0
+111,38,3,6,Rishabh Pant,Mid-wicket,dive,25.83,4.89,546.1,28.2,7.74,,,True,2
+112,48,4,0,Rohit Sharma,Slip,chase,16.1,3.29,275.6,3.1,8.79,,,True,3
+113,36,4,8,Mohammed Siraj,Fine Leg,pickup_throw,23.97,9.83,466.4,6.7,5.98,0.42,19.2,True,4
+114,2,4,1,Virat Kohli,Gully,chase,6.19,-14.04,441.5,31.5,8.06,,,True,0
+115,31,4,6,Rishabh Pant,Mid-wicket,chase,-26.95,48.58,223.7,22.7,8.12,,,True,4
+116,48,4,7,Suryakumar Yadav,Square Leg,catch,-49.64,37.62,479.9,9.2,7.84,,33.2,True,1
+117,10,3,3,Ravindra Jadeja,Cover,misfield,-60.11,-6.18,615.5,34.1,9.1,,,False,0
+118,32,4,8,Mohammed Siraj,Fine Leg,catch,-26.56,-44.16,354.7,4.6,4.73,,19.6,True,1
+119,31,1,4,Jasprit Bumrah,Mid-off,dive,-39.77,-1.53,523.9,29.1,5.53,,,True,1
