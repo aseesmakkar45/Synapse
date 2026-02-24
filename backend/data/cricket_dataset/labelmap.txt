@@ -1,0 +1,8 @@
+fielder
+batter
+bowler
+wicketkeeper
+umpire
+ball
+stumps
+boundary_rope
